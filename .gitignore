@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Output files (optional - remove these lines if you want to include outputs)
+output_single_image.jpg
+output_frames/
+parking_detection_compatible.avi
+
+# Large model files (optional - uncomment if you don't want to push large files)
+# yolov8n.pt
+# runs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

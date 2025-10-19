@@ -1,0 +1,13 @@
+names:
+- space-empty
+- space-occupied
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: pklot-t231l
+  url: https://universe.roboflow.com/cmsc-190/pklot-t231l/dataset/3
+  version: 3
+  workspace: cmsc-190
+test: ../test/images
+train: ../train/images
+val: ../valid/images
